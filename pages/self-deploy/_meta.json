@@ -2,5 +2,6 @@
   "vercel": "Running on Vercel",
   "netlify": "Running on Netlify",
   "railway": "Running on Railway",
-  "docker": "Running on Docker"
+  "docker": "Running on Docker",
+  "easypanel": "Running on Easypanel"
 }
