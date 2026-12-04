@@ -2,5 +2,6 @@
   "vercel": "Running on Vercel",
   "netlify": "Running on Netlify",
   "railway": "Running on Railway",
+  "zopday": "Running on ZopDay",
   "docker": "Running on Docker"
 }
